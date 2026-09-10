@@ -284,7 +284,7 @@ export default function Home() {
                 {str(pick(best.data, "Subject", "subject", "name"))}
               </p>
               <p className="text-sm text-muted-foreground">
-                Average {fmt(pickNum(best.data, "Average", "average", "avg", "Marks"))}
+                Pass rate {fmt(pickNum(best.data, "Pass_Percentage", "pass_percentage", "PassPercentage"))}%
               </p>
             </Async>
           </Card>
@@ -297,7 +297,7 @@ export default function Home() {
                 {str(pick(weak.data, "Subject", "subject", "name"))}
               </p>
               <p className="text-sm text-muted-foreground">
-                Average {fmt(pickNum(weak.data, "Average", "average", "avg", "Marks"))}
+                Pass rate {fmt(pickNum(weak.data, "Pass_Percentage", "pass_percentage", "PassPercentage"))}%
               </p>
             </Async>
           </Card>
